@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Life Tracker</title>
+    <meta name="theme-color" content="#00f3ff">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="cyberpunk-bg">
+    <canvas id="matrix-canvas"></canvas>
+    <div class="scanlines"></div>
+
+    <div class="glass-container">
+        <header>
+            <h1>LIFE_TRACKER_V1.0</h1>
+            <p>Ready for daily sync...</p>
+        </header>
+
+        <main>
+            <!-- Medication Section -->
+            <section class="card" id="meds-tracker">
+                <h2>Medication Sync</h2>
+                <div class="meds-grid">
+                    <div class="med-item" id="med-daily">
+                        <label class="cyber-checkbox">
+                            <input type="checkbox" id="med-check">
+                            <span class="checkmark"></span>
+                            Daily Medication Taken
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Shopping List Section -->
+            <section class="card" id="shopping-list-sect">
+                <h2>Shopping_List.txt</h2>
+                <div class="shopping-input-group">
+                    <input type="text" id="shop-input" placeholder="New item...">
+                    <select id="shop-category">
+                        <option value="Supermarkt">🛒 Supermarkt</option>
+                        <option value="Apotheke">💊 Apotheke</option>
+                        <option value="Baumarkt">🛠️ Baumarkt</option>
+                        <option value="Sonstiges">📑 Sonstiges</option>
+                    </select>
+                    <button id="add-shop-btn">Add</button>
+                </div>
+                <div id="shopping-list-container">
+                    <!-- Categories and items will be rendered here -->
+                </div>
+            </section>
+
+            <!-- Console Log remains for Hacker Flair -->
+            <section class="card terminal" id="system-log">
+                <h2>System Log</h2>
+                <div id="terminal-output">
+                    <p class="log-entry">> System initialized.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <button id="clear-all-btn">Clear All Data</button>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+                .then(() => console.log("Cyber-Life Service Worker Registered"));
+        }
+    </script>
+</body>
+
+</html>

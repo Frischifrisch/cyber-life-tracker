@@ -1,0 +1,14 @@
+{
+    "name": "Premium Dashboard Explorer",
+    "version": "1.0.0",
+    "agent": {
+        "role": "Lead Software Architect",
+        "capabilities": [
+            "code-generation",
+            "testing",
+            "architecture-review",
+            "security-audit"
+        ],
+        "preferred_llm": "gemini-3-pro"
+    }
+}
