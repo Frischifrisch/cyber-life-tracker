@@ -27,6 +27,18 @@ function drawMatrix() {
 }
 setInterval(drawMatrix, 50);
 
+// Cyber Clock Logic
+function updateClock() {
+    const now = new Date();
+    const timeStr = now.toLocaleTimeString('de-DE', { hour12: false });
+    const dateStr = now.toLocaleDateString('de-DE', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' }).toUpperCase();
+
+    document.getElementById('clock-time').textContent = timeStr;
+    document.getElementById('clock-date').textContent = dateStr;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
 // Terminal Logging
 const terminal = document.getElementById('terminal-output');
 function log(msg) {

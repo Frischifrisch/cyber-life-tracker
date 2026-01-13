@@ -55,13 +55,20 @@ body {
     clip-path: polygon(0% 0%, 100% 0%, 100% 95%, 95% 100%, 0% 100%);
 }
 
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
 h1 {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 2px;
     color: var(--primary);
     text-shadow: 2px 2px var(--secondary);
-    margin-bottom: 0px;
+    margin: 0;
 }
 
 header p {
@@ -69,6 +76,27 @@ header p {
     font-size: 0.8rem;
     color: var(--secondary);
     margin-top: 5px;
+}
+
+.cyber-clock {
+    text-align: right;
+    font-family: monospace;
+}
+
+#clock-time {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    text-shadow: 0 0 10px var(--primary);
+}
+
+#clock-date {
+    display: block;
+    font-size: 0.65rem;
+    color: var(--secondary);
+    letter-spacing: 1px;
+    margin-top: 2px;
 }
 
 .card {
